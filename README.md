@@ -76,8 +76,8 @@ Limited scalability in current version
 🔔 SMS/Email notifications
 📍 Live delivery tracking
 ☁ Cloud-based deployment
-🏁 Conclusion
 
+🏁 Conclusion
 The Gas Management System simplifies the gas booking and delivery process by replacing manual operations with a digital solution. It improves efficiency, accuracy, and user experience for both customers and administrators.
 
 This project can be further enhanced into a full-scale commercial system with advanced features and integrations.
