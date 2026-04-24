@@ -5,9 +5,7 @@
 <link rel="stylesheet" href="custom/js/order.js">
 
 <?php include('./constant/connect.php');?>
-<!--  Author Name- Mayuri K. 
- for any PHP, Codeignitor, Laravel OR Python work contact me at mayuri.infospace@gmail.com  
- Visit website - www.mayurik.com -->
+
 
  
 
@@ -203,9 +201,7 @@
 
 
 <?php include('./constant/layout/footer.php');?>
-<!--  Author Name- Mayuri K. 
- for any PHP, Codeignitor, Laravel OR Python work contact me at mayuri.infospace@gmail.com  
- Visit website - www.mayurik.com -->
+
 
 
 

@@ -3,7 +3,7 @@
 
 <?php include('./constant/layout/sidebar.php');?>   
 <?php include('./constant/connect');
-$sql = "SELECT * FROM tbl_client WHERE delete_status = 0";
+$sql = "SELECT * FROM tbl_client WHERE delete_status = 0 and status= 2";
 $result = $connect->query($sql);
 //echo $sql;exit;
 
@@ -12,11 +12,11 @@ $result = $connect->query($sql);
 
 <div class="row page-titles">
 <div class="col-md-5 align-self-center">
-<h3 class="text-primary"> View Consumer</h3> </div>
+<h3 class="text-primary"> Approved Connection</h3> </div>
 <div class="col-md-7 align-self-center">
 <ol class="breadcrumb">
 <li class="breadcrumb-item"><a href="javascript:void(0)">Home</a></li>
-<li class="breadcrumb-item active">View Consumer</li>
+<li class="breadcrumb-item active">Approved Connection</li>
 </ol>
 </div>
 </div>
@@ -30,7 +30,6 @@ $result = $connect->query($sql);
 <div class="card">
 <div class="card-body">
 
-<a href="add_client.php"><button class="btn btn-primary">Add Consumer</button></a>
 
 <div class="table-responsive m-t-40">
 <table id="myTable" class="table table-bordered table-striped">
@@ -44,7 +43,7 @@ $result = $connect->query($sql);
 <th>Mobile NO</th>
 <th>ID Proof Number</th>
 <th>Address</th>
-<th>Action</th>
+
 </tr>
 </thead>
 <tbody>
@@ -61,16 +60,16 @@ $no+=1;
 <td><?php echo $row['reffering'] ?></td>
 <td><?php echo $row['address'] ?></td>
 
-<td>
 
-<a href="editclient.php?id=<?php echo $row['id']?>"><button type="button" class="btn btn-xs btn-primary" ><i class="fa fa-pencil"></i></button></a>
-
-
-
-<a href="php_action/removeclient.php?id=<?php echo $row['id']?>" ><button type="button" class="btn btn-xs btn-danger" onclick="return confirm('Are you sure to delete this record?')"><i class="fa fa-trash"></i></button></a>
+<!-- 
+<a href="edit_connection.php?id=<?php //echo $row['id']?>"><button type="button" class="btn btn-xm btn-primary" >Change Status</button></a> -->
 
 
-</td>
+
+<!-- <a href="php_action/removeclient.php?id=<?php //echo $row['id']?>" ><button type="button" class="btn btn-xs btn-danger" onclick="return confirm('Are you sure to delete this record?')"><i class="fa fa-trash"></i></button></a> -->
+
+
+
 </tr>
 
 </tbody>
@@ -84,8 +83,6 @@ $no+=1;
 
 
 <?php include('./constant/layout/footer.php');?>
-<!--  Author Name- Mayuri K. 
- for any PHP, Codeignitor, Laravel OR Python work contact me at mayuri.infospace@gmail.com  
- Visit website - www.mayurik.com -->
+
 
 

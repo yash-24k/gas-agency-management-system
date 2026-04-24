@@ -1,87 +1,94 @@
-# Gas_management_system
-🔥 Gas Management System
+# 🚀 Gas Agency Management System
 
-A Gas Management System developed using modern technologies to efficiently manage gas bookings, customer records, and delivery tracking. This system digitizes the traditional gas distribution process, making it faster, more organized, and user-friendly.
+A software solution designed to automate and manage the operations of a gas agency efficiently. This system helps in handling customer records, gas bookings, inventory, billing, and delivery tracking.
 
-This project focuses on improving efficiency, transparency, and automation in gas agency operations.
+---
 
-🎯 Project Objective
+## 📌 📖 Project Overview
+The Gas Agency Management System replaces the traditional manual system (registers & paperwork) with a digital platform. It improves efficiency, reduces errors, and enhances customer service.
 
-To build a system that can:
-Manage customer details
-Handle gas booking requests
-Track delivery status
-Maintain records digitally
+---
 
-…reducing manual work and improving accuracy.
+## 🎯 Objectives
+- Automate gas booking process
+- Manage customer records efficiently
+- Track inventory in real-time
+- Simplify billing and payment system
+- Improve delivery tracking
 
-🚀 Features
-👤 Customer Registration & Login
-📦 Gas Booking System
-🚚 Delivery Tracking
-🧾 Booking History Management
-🔐 Admin Panel for full control
-📊 Data stored and managed using database
-⚡ Fast and user-friendly interface
-💻 Reduces manual paperwork
+---
 
-🏗️ System Architecture
-🔧 Hardware Requirements
-Computer/Laptop
-Minimum 4 GB RAM
-20 GB free storage
-Internet connection
+## ⚙️ Features
+- 🧾 Customer Management (Add, Update, Delete)
+- 📦 Inventory Management (Cylinder tracking)
+- 📑 Order Management
+- 🚚 Delivery Tracking
+- 💳 Billing & Payment Processing
+- 📊 Report Generation
 
-💻 Software Stack
-Component	Technology
-Frontend	HTML, CSS, JavaScript
-Backend	PHP / Java (update based on your project)
-Database	MySQL
-Server	XAMPP / WAMP
-IDE	VS Code / Eclipse
+---
 
-⚙️ Modules / Workflow
-🔹 1. User Module
-Register/Login
-Book gas cylinder
-View booking status
-Check booking history
-🔹 2. Admin Module
-Manage customers
-View and approve bookings
-Update delivery status
-Manage system data
-🔹 3. Booking Process
-User places request
-Admin processes request
-Delivery is scheduled
-Status updated in system
+## 🧠 Problem in Existing System
+- Manual record handling (error-prone)
+- Difficult to update/delete records
+- No data security
+- Time-consuming operations
+- Hard to track customer history
 
-📊 Key Benefits
-📉 Reduces manual errors
-⏱ Saves time and effort
-📁 Organized data management
-🔍 Easy tracking and monitoring
-👨‍💼 Improves admin efficiency
+---
 
-⚠️ Limitations
-Requires internet connection
-Basic UI (can be improved)
-Limited scalability in current version
+## 💡 Solution
+This system digitizes all operations and provides:
+- Faster processing
+- Better data security
+- Easy report generation
+- Improved customer experience
 
+---
 
-🔮 Future Enhancements
-📱 Mobile application support
-💳 Online payment integration
-🔔 SMS/Email notifications
-📍 Live delivery tracking
-☁ Cloud-based deployment
+## 🛠️ Tech Stack
+- Frontend: Visual Basic 6.0
+- Backend: SQL Server 2000
+- OS: Windows
 
-🏁 Conclusion
-The Gas Management System simplifies the gas booking and delivery process by replacing manual operations with a digital solution. It improves efficiency, accuracy, and user experience for both customers and administrators.
+---
 
-This project can be further enhanced into a full-scale commercial system with advanced features and integrations.
+## 🗂️ Database Structure
+- Customer Table
+- Connection Table
+- Cylinder Table
+- Employee Table
+- Order Table
 
-📌 Tech Stack Summary
+---
 
-HTML • CSS • JavaScript • PHP • MySQL • XAMPP
+## 🧪 Testing
+- ✔ Black Box Testing
+- ✔ White Box Testing
+- ✔ Unit Testing
+- ✔ Integration Testing
+
+---
+
+## 🚀 Future Scope
+- AI & Machine Learning integration
+- Cloud-based system
+- Enhanced security
+- Support for renewable energy systems
+
+---
+
+## 👨‍💻 Author
+**Yash V. Kulkarni**
+
+---
+
+## 📚 References
+- Google
+- Student Project Guide
+- Software Window
+
+---
+
+## ⭐ Conclusion
+This system helps gas agencies improve efficiency, reduce manual work, and provide better services to customers.
